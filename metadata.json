@@ -1,0 +1,6 @@
+{
+  "name": "RN Rent A Car",
+  "description": "Enterprise car rental service featuring hybrid vehicles including Toyota Prius, Toyota Aqua, Honda Fit, sedans, and SUVs with flexible rates and seasonal offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
